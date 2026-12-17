@@ -12,5 +12,19 @@
     "amount": 16.99,
     "date": "10/2026",
     "note": "Tonie 'Herbst- und Laternenlieder' für die Gruppe"
+  },
+  {
+    "id": 3,
+    "type": "out",
+    "amount": 12.99,
+    "date": "12/2026",
+    "note": "Stockpferd für die Gruppe"
+  },
+  {
+    "id": 4,
+    "type": "out",
+    "amount": 20.00,
+    "date": "12/2026",
+    "note": "2 große Spielzeugautos für die Gruppe"
   }
 ]
